@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>카메라로 영상 녹화하기 · BG Recorder</title>
+<meta name="description" content="BG Recorder 영상 촬영 및 음성 녹음 앱 이용 안내, 문의 방법, 개인정보 처리방침">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header><a class="brand" href="../../"><span></span>BG Recorder</a>
+<nav><a href="../../">이용 안내</a><a href="../../privacy/">개인정보 처리방침</a></nav></header>
+<main>
+<section class="hero">
+<p class="eyebrow">Android · BG Recorder 1.0.0</p>
+<h1>카메라로 영상 녹화하기</h1>
+<p lang="en"><strong>Camera recording</strong> · <a href="./camera.mp4">Open MP4</a></p>
+<video controls playsinline muted preload="metadata" aria-label="카메라로 영상 녹화하기" width="720" height="1280"
+ style="display:block;object-fit:contain;width:100%;height:auto;max-height:68vh;max-width:390px;margin:20px auto;background:#10131d;border-radius:16px">
+<source src="./camera.mp4" type="video/mp4">
+<a href="./camera.mp4">시연 영상 열기</a></video>
+<p>Android 16 에뮬레이터에서 가상 카메라와 마이크를 사용했습니다. 시연은 무음이며 2배속입니다.</p>
+<p>카메라와 마이크를 사용해 기기에 영상을 저장합니다. 영상 녹화 시작을 누른 뒤 안내와 권한 요청을 확인하세요. 다른 앱을 열어도 촬영은 이어집니다. 녹화 상태 알림을 펼쳐 정지를 누르면 영상이 저장됩니다.</p>
+</section>
+<article lang="en"><h2 style="margin-top:0">Foreground service demonstration</h2>
+<p>The user starts recording while the app is visible. The app requests permission to use the camera, microphone and notifications. The second recording demonstrates switching to the home screen and stopping from the notification. The camera stream goes to a local MP4 file. The app does not transmit the video. A delayed start or interruption would lose part of the scene.</p>
+<p>Recorded on an Android 16 emulator with simulated inputs. Silent screen recording at 2× speed.</p></article></main>
+<footer>© 2026 이상협 · BG Recorder
+<a href="mailto:sionhyeop@gmail.com">sionhyeop@gmail.com</a></footer>
+</body>
+</html>
