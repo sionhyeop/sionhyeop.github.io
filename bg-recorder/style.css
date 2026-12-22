@@ -25,3 +25,17 @@ summary::marker { color:#d84135 }
 .cta { display:inline-block; margin:4px 0 8px; font-weight:bold; border-radius:50px; padding:11px 20px; background:white; color:#141f37; text-decoration:none }
 footer { font-size:14px; color:#525e73; margin:38px 0 24px; border-top:1px solid #e7eaf0; border-bottom:none }
 @media (max-width:520px) { header,footer { gap:9px } body { font-size:15px } .hero { padding-top:24px } }
+.languages { padding:14px 0; gap:7px 18px; border-bottom:1px solid #e7eaf0; font-size:14px }
+.languages a { padding:4px 0; color:#495268; text-decoration:none }
+.languages a:hover,.languages a[aria-current] { text-decoration:underline; color:#b83427 }
+.languages a[aria-current],.stores a { font-weight:700 }
+.stores { font-size:15px; word-spacing:1px }
+.android { display:grid; grid-template-columns:1fr minmax(148px,28%); gap:clamp(16px,3vw,30px); align-items:center }
+.android img { width:100%; height:auto; display:block; border-radius:14px }
+html[lang=ja] body { word-break:normal }
+:focus-visible { outline:3px solid #1580b9; outline-offset:4px }
+@media (max-width:580px) {
+  .android { grid-template-columns:1fr }
+  .android a { max-width:240px; width:80%; margin:auto }
+  .languages { gap:4px 14px }
+}
