@@ -1,0 +1,27 @@
+* { box-sizing:border-box }
+body { margin:0 auto; max-width:880px; padding:0 clamp(20px,6vw,68px); color:#181d2b; background:#fff; font:16px/1.75 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif; word-break:keep-all; overflow-wrap:anywhere }
+a { color:#bd3125; text-decoration-thickness:1px; text-underline-offset:4px }
+a:hover { text-decoration:underline }
+header,footer,nav,.brand { display:flex; align-items:center; gap:18px; flex-wrap:wrap }
+header,footer { justify-content:space-between; border-bottom:1px solid #e7eaf0; padding:26px 0 }
+header a,footer a { color:#444c60; font-size:14px; text-decoration:none }
+.brand { gap:10px; font-size:20px; letter-spacing:-.5px; font-weight:800; color:#181d2b }
+.brand span { display:inline-block; width:24px; height:24px; border:4px solid #182340; border-radius:50%; box-shadow:inset 0 0 0 4px white; background:#ea4b45 }
+h1,h2,h3 { line-height:1.35; letter-spacing:-.04em }
+h1 { font-size:clamp(30px,5vw,44px); margin:8px 0 18px }
+h2 { margin:40px 0 16px; font-size:clamp(22px,3vw,27px) }
+h3 { margin:0 0 8px; font-size:19px }
+p { margin:10px 0 14px; color:#40495a }
+.hero { padding:36px 0 18px; border-bottom:1px solid #e7eaf0 }
+.eyebrow { font-weight:700; color:#bd3125; font-size:15px }
+article,.help { background:#f4f6fa; border-radius:22px; padding:24px; margin:16px 0 }
+article p:last-child,.help p:last-child { margin-bottom:0 }
+details { padding:18px 0; border-bottom:1px solid #e7eaf0 }
+summary { cursor:pointer; font-weight:650 }
+summary::marker { color:#d84135 }
+.help { margin-top:42px; background:#121c32; padding:clamp(22px,4vw,36px); color:white }
+.help h2 { margin-top:0 }
+.help p { color:#d5dced }
+.cta { display:inline-block; margin:4px 0 8px; font-weight:bold; border-radius:50px; padding:11px 20px; background:white; color:#141f37; text-decoration:none }
+footer { font-size:14px; color:#525e73; margin:38px 0 24px; border-top:1px solid #e7eaf0; border-bottom:none }
+@media (max-width:520px) { header,footer { gap:9px } body { font-size:15px } .hero { padding-top:24px } }
